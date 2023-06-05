@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/bahaasala/blok-tech-team-b/wiki/concept)
+* [Ideas & Concept](https://github.com/bahaasala/blok-tech-team-b/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/bahaasala/blok-tech-team-b/wiki/audience)
 * [Requirements](https://github.com/bahaasala/blok-tech-team-b/wiki/requirements)
 * [Design & Styling](https://github.com/bahaasala/blok-tech-team-b/wiki/design)
