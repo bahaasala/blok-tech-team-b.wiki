@@ -8,4 +8,5 @@ All fixes should be done in your code editor
 ## Github editing
 All fixes should be done in your own code editor. Never in the the online repository.
 
-## 
+## Projects
+All progress should be documented in the Github projects. New tasks should be added to the to do, when fini
