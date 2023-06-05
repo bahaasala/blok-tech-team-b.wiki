@@ -1,10 +1,12 @@
 ## Regels over branches
 All fixes should be done in your code editor
 
-* Main - productie
-* Dev - Staat al het werk
-* Feature - krijgt een branch met de naam van de feature, daarna gemerged met development
-* Bugfix branch - Nadat de code 
+* Main - production
+* Dev - Contains all the work
+* Feature - Gets a branch with the name of the feature, then merged with development
+* Bugfix branch - After checking 
 
-## Rules about
-All fixes should be done in your own code editor. Never in the 
+## Github rules
+All fixes should be done in your own code editor. Never in the the online repository.
+
+## 
