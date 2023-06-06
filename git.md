@@ -12,8 +12,8 @@ All fixes should be done in your code editor, never in directly in the online re
 ### 2. Branches
 * Main - When all code in the dev and bugfix branch has been checked and fixed. Then the team may decide together to merge those branches into the main. This will primarly be done at the last stages of development.
 * Dev - Contains all the completed works of the developers after completing their feature of the app as a whole.
-* Feature - Gets a branch with the name of the feature of each developer. The developer must make multiple branches of their feature to make sure the dev has fallbacks and code to look back on before merging to main.
-* Bugfix branch - After checking the code in the dev branch, if there are any bugs. It should be added to the bugfix branch.
+* Feature - create a branche for every feature needed, where all developers can switch to and work on. If multiple developers are working on the same feature, then create multiple branches from the chosen feature branche. Finally merge the branche back in the feature branche.
+* Bugfix branch - After checking the code in the dev branch, if there are any bugs. Create a branche from develop and give it a clear name. For example: "bugfix/color_blue".
 
 **The flow of branch usage:**
 1. Feature branches, Done? -> step 2
