@@ -18,3 +18,6 @@
 * Midjourney. (z.d.). Midjourney. http://midjourney.com/
 * CMD Methods. (z.d.-c). https://cmdmethods.nl/cards/workshop/sketching
 * CMD Methods. (z.d.-d). https://cmdmethods.nl/cards/stepping-stones/design-specification
+* Git - About Version Control. (z.d.). https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+* Source Control with Git in Visual Studio Code. (2021, 3 november). https://code.visualstudio.com/docs/sourcecontrol/overview#:~:text=The%20Source%20Control%20icon%20in,STAGED%20CHANGES%20and%20MERGE%20CHANGES.
+* Connecting to GitHub with SSH - GitHub Docs. (z.d.). GitHub Docs. https://docs.github.com/en/authentication/connecting-to-github-with-ssh
