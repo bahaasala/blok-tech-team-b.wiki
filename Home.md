@@ -1,4 +1,4 @@
-# Explora
+# Explora team assignment
 
 Welcome to Explora! This repository contains the built Node.js web application, Explora. This is the team version of Explora made by:
 * Bahaa Salaymeh | bahaa.salaymeh@hva.nl
