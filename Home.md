@@ -20,6 +20,7 @@ A travel app that connects users with pre-organized trips created by other trave
 * Create an account
 * Log in
 * Book a hotel
+* Cancel a hotel booking
 * Update account settings
 
 ## 🤝 **Code of Conduct**
