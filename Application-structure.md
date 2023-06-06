@@ -21,7 +21,7 @@ const connectDB = async () => {
 };
 connectDB();
 ```
-After that, we configured the server to handle static files. This ensures that essential files like CSS stylesheets and client-side JavaScript are accessible to users. We also implemented a templating engine with layouts:
+Afterward, we configured the server to handle static files. This ensures that essential files like CSS stylesheets and client-side JavaScript are accessible to users. We also implemented a templating engine with layouts:
 
 ```javascript
 // set templating engine
