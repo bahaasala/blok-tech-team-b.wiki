@@ -9,3 +9,6 @@
 * Intrepid Travel. (z.d.). Small Group Tours & Travel, Big Adventures | Intrepid Travel. http://intrepidtravel.com/
 * Vakantiehuizen & Appartementen te Huur - Airbnb. (z.d.). Airbnb. http://airbnb.nl/
 * Unsplash. (z.d.). Beautiful Free Images & Pictures | Unsplash. Unsplash. https://unsplash.com/
+* CMD Methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/requirements-list
+* Wikipedia contributors. (2022b). MoSCoW method. Wikipedia. https://en.wikipedia.org/wiki/MoSCoW_method
+* MoSCoW Prioritization. (2022, 21 december). https://www.productplan.com/glossary/moscow-prioritization/
