@@ -12,3 +12,7 @@
 * CMD Methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/requirements-list
 * Wikipedia contributors. (2022b). MoSCoW method. Wikipedia. https://en.wikipedia.org/wiki/MoSCoW_method
 * MoSCoW Prioritization. (2022, 21 december). https://www.productplan.com/glossary/moscow-prioritization/
+* CMD Methods. (z.d.-b). https://cmdmethods.nl/cards/stepping-stones/mood-board
+* Dribbble - Discover the World’s Top Designers & Creative Professionals. (z.d.). https://dribbble.com/
+* Behance. (z.d.-b). https://www.behance.net/
+* Midjourney. (z.d.). Midjourney. http://midjourney.com/
