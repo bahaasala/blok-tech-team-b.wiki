@@ -36,7 +36,7 @@ For the team project we needed to figure out what each of us wanted to do within
 **W** = Won't Have
 
 > References:
-
+>
 > - CMD Methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/requirements-list
 > - Wikipedia contributors. (2022b). MoSCoW method. Wikipedia. https://en.wikipedia.org/wiki/MoSCoW_method
 > - MoSCoW Prioritization. (2022, 21 december). https://www.productplan.com/glossary/moscow-prioritization/
