@@ -21,3 +21,7 @@
 * Git - About Version Control. (z.d.). https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 * Source Control with Git in Visual Studio Code. (2021, 3 november). https://code.visualstudio.com/docs/sourcecontrol/overview#:~:text=The%20Source%20Control%20icon%20in,STAGED%20CHANGES%20and%20MERGE%20CHANGES.
 * Connecting to GitHub with SSH - GitHub Docs. (z.d.). GitHub Docs. https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+* Testim. (2021, 23 augustus). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-driven E2E automation with code-like flexibility for your most resilient tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+* GitHub: Let’s build from here. (z.d.). GitHub. https://raw.githubusercontent.com/
+* hAarthi. (2023). How to Start Linting your JavaScript Code? Atatus Blog - For DevOps Engineers, Web App  Developers and Server Admins. https://www.atatus.com/blog/how-to-start-linting-your-javascript-code/#jshint
+* Prettier · Opinionated Code Formatter. (z.d.). https://prettier.io/
