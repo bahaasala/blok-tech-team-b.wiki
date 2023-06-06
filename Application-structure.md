@@ -1,11 +1,10 @@
-For our app, we are using the following NPM installs: 
-* Node.js:
-* Express: Required to create a web server.
-* BCrypt: Provides functions for hashing and comparing passwords.
-* Express-session: Enables session management.
-* EJS: For using templates to generate HTML pages.
+Our application has specifically been organized and structured on both the server-side and the client-side to ensure seamless operations throughout the entire user experience, from the initial launch to the user gathering valuable feedback. Furthermore, we have taken great care in designing the map structure in a way that facilitates the understanding of the app's architecture, particularly for newly onboarded developers.
 
-In my application, I have carefully structured the server-side and the client-side workflow to ensure smooth operation from the start to the user's feedback.
+By implementing a systematic approach to organizing the various components and functionalities of our application, we aim to create a user-friendly and efficient system. The server-side components have been thoughtfully arranged to optimize performance, reliability, and scalability, while the client-side elements have been carefully structured to provide a smooth and intuitive user interface.
+
+We understand the importance of enabling a seamless transition for new developers joining our team. Therefore, we have devoted considerable effort to structuring the map of our application. This map structure provides a clear and comprehensive overview of how the different modules, features, and interactions are organized and interconnected.
+
+By emphasizing clarity in our development process, we strive to empower developers to take a quick look in the underlying architecture of the application. This facilitates efficient collaboration, reduces the learning curve for new team members, and promotes a good development environment where future enhancements and updates can be seamlessly integrated.
 
 The first step in this workflow is establishing a connection to the database within the server:
 ```javascript
@@ -21,14 +20,16 @@ const connectDB = async () => {
   }
 };
 connectDB();
-After that, I configured the server to handle static files. This ensures that essential files like CSS stylesheets and client-side JavaScript are accessible to users. I also implemented a templating engine with layouts:
+```
+After that, we configured the server to handle static files. This ensures that essential files like CSS stylesheets and client-side JavaScript are accessible to users. We also implemented a templating engine with layouts:
 
+```javascript
 // set templating engine
 app.use(expressLayouts);
 app.set("layout", "./layouts/layout");
 app.set("view engine", "ejs").set("views", "views");
 ```
-Afterward, I proceeded to structure the routes of my application, handling both GET and POST requests. Here is an example of a GET request route of the homepage:
+We proceeded to structure the routes of our application, handling both GET and POST requests. Here is an example of a GET request route of the homepage:
 
 ```javascript
 // routes GET requests
@@ -46,9 +47,9 @@ app.get("/", async (req, res) => {
   }
 });
 ```
-In this specific GET request route, I retrieve user data from the database and fetch all trips to display on the homepage. The homepage is rendered using the "index.ejs" template, which serves as the view for this route. By populating the template with the retrieved data, I can dynamically generate the content of the homepage for the user to see.
+In this specific GET request route, we retrieve user data from the database and fetch all trips to display on the homepage. The homepage is rendered using the "index.ejs" template, which serves as the view for this route. By populating the template with the retrieved data, we can dynamically generate the content of the homepage for the user to see.
 
-formatDate
+## formatDate
 Additionally, within the route, I apply a date formatting process to ensure that the date is presented in the desired format, such as "23-05-2023" instead of "2023/23/05". This formatting step helps to standardize the date representation.
 
 After formatting the date, I pass it as a variable to the view. This allows the user to see the properly formatted date when the view is rendered, providing a more user-friendly experience.
@@ -71,5 +72,15 @@ trip.availability.forEach((available) => {
   }
 });
 ```
-Files structure
-This is how my folder structure looks like. A well-organized folder structure is essential for a professional and organized application. It makes file management easier, improves collaboration, and reduces issues.
+## Files structure
+This is how the folder structure looks like. A well-organized folder structure is essential for a professional and organized application. It makes file management easier, improves collaboration, and reduces issues, like bugs.
+
+FOTO!!!!!!!!!!!!!!!!!!!
+
+For our back-end application structure, we are using the following NPM installs: 
+* Express: Required to create a web server.
+* BCrypt: Provides functions for hashing and comparing passwords.
+* Express-session: Enables session management.
+* EJS: For using templates to generate HTML pages.
+
+
