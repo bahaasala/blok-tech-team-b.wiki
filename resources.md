@@ -16,3 +16,5 @@
 * Dribbble - Discover the World’s Top Designers & Creative Professionals. (z.d.). https://dribbble.com/
 * Behance. (z.d.-b). https://www.behance.net/
 * Midjourney. (z.d.). Midjourney. http://midjourney.com/
+* CMD Methods. (z.d.-c). https://cmdmethods.nl/cards/workshop/sketching
+* CMD Methods. (z.d.-d). https://cmdmethods.nl/cards/stepping-stones/design-specification
