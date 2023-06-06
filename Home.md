@@ -14,6 +14,10 @@ A travel app that connects users with pre-organized trips created by other trave
 * Book a hotel
 * Update account settings
 
+## 🤝 **Code of Conduct**
+
+This project uses a [Contributer Covenant](CODE_OF_CONDUCT.md) Code of Conduct. For more information or questions mail us.
+
 ## 📦 **Installation**
 
 Before getting started, ensure that you have Node.js installed on your system. Then, navigate to the project's directory in the terminal and run the following command to install the necessary npm packages:
