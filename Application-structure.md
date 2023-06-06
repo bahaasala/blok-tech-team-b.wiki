@@ -50,9 +50,9 @@ app.get("/", async (req, res) => {
 In this specific GET request route, we retrieve user data from the database and fetch all trips to display on the homepage. The homepage is rendered using the "index.ejs" template, which serves as the view for this route. By populating the template with the retrieved data, we can dynamically generate the content of the homepage for the user to see.
 
 ## formatDate
-Additionally, within the route, I apply a date formatting process to ensure that the date is presented in the desired format, such as "23-05-2023" instead of "2023/23/05". This formatting step helps to standardize the date representation.
+Additionally, within the route, we apply a date-formatting-process to ensure that the date is presented in the desired format, such as "23-05-2023" instead of "2023/23/05". This formatting step helps to standardize the date representation.
 
-After formatting the date, I pass it as a variable to the view. This allows the user to see the properly formatted date when the view is rendered, providing a more user-friendly experience.
+After formatting the date, we pass it as a variable to the view. This allows the user to see the properly formatted date when the view is rendered, providing a more user-friendly experience.
 ```javascript
 // format date
 const formatDate = (dateString) => {
