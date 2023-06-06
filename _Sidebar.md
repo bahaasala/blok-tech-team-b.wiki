@@ -11,12 +11,12 @@
 
 
 ## 🗂️ Application structure
-* [Application structure](https://github.com/bahaasala/blok-tech-team-b/structure)
-* [Database structure](https://github.com/bahaasala/blok-tech-team-b/database)
-* [Client-side structure](https://github.com/bahaasala/blok-tech-team-b/component)
+* [Application structure](https://github.com/bahaasala/blok-tech-team-b/wiki/structure)
+* [Database structure](https://github.com/bahaasala/blok-tech-team-b/wiki/database)
+* [Client-side structure](https://github.com/bahaasala/blok-tech-team-b/wiki/component)
 * [Deployment](https://github.com/bahaasala/blok-tech-team-b/wiki/deployment)
 
 ## Meta 
-* [Feedback](https://github.com/bahaasala/blok-tech-team-b/feedback)
-* [Process](https://github.com/bahaasala/blok-tech-team-b/process)
-* [Resources](https://github.com/bahaasala/blok-tech-team-b/resources)
+* [Feedback](https://github.com/bahaasala/blok-tech-team-b/wiki/feedback)
+* [Process](https://github.com/bahaasala/blok-tech-team-b/wiki/process)
+* [Resources](https://github.com/bahaasala/blok-tech-team-b/wiki/resources)
