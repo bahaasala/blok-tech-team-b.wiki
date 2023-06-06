@@ -21,4 +21,4 @@ The students have the following characteristics:
 
 > References
 >
-> - https://unsplash.com
+> - Unsplash. (z.d.). Beautiful Free Images & Pictures | Unsplash. Unsplash. https://unsplash.com/
