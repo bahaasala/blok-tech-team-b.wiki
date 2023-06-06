@@ -8,7 +8,8 @@ In this phase of the project, we have conducted brainstorming sessions to genera
 
 In addition to the original concept made by Bahaa, we decided to add some extra features to the Explora App. Features such as, Create account, Log in, Book a hotel, Cancel a hotel booking and Update account settings. This way all of our team members will add something to the project. Also this way the prototype will be more fleshed out and work more like a real application. We decided to take the project into this direction after making a rough sketch of the user flow. This flow helped us to make sense of what direction we wanted to take.
 
-![1cab531b-e6ab-499b-bd83-cb448b1f052f](https://github.com/bahaasala/blok-tech-team-b/assets/118165939/a8049056-6b48-4ef1-908f-074169548813)
+<img width="786" alt="Scherm­afbeelding 2023-06-06 om 08 43 53" src="https://github.com/bahaasala/blok-tech-team-b/assets/118165939/8732f76b-c537-4ee1-9f1d-5dc4ab37e311">
+
 
 ## My interest
 
