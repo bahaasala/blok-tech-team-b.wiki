@@ -6,6 +6,8 @@ We understand the importance of enabling a seamless transition for new developer
 
 By emphasizing clarity in our development process, we strive to empower developers to take a quick look in the underlying architecture of the application. This facilitates efficient collaboration, reduces the learning curve for new team members, and promotes a good development environment where future enhancements and updates can be seamlessly integrated.
 
+## Workflow
+
 The first step in this workflow is establishing a connection to the database within the server:
 ```javascript
 // connect to MongoDB
