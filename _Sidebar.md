@@ -11,7 +11,7 @@
 
 
 ## 🗂️ Application structure
-* [Application structure](https://github.com/bahaasala/blok-tech-team-b/wiki/structure)
+* [Application structure](https://github.com/bahaasala/blok-tech-team-b/wiki/Application-structure)
 * [Database structure](https://github.com/bahaasala/blok-tech-team-b/wiki/database)
 * [Client-side structure](https://github.com/bahaasala/blok-tech-team-b/wiki/component)
 * [Deployment](https://github.com/bahaasala/blok-tech-team-b/wiki/deployment)
