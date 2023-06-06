@@ -6,8 +6,16 @@ Welcome to Explora! This repository contains the built Node.js web application, 
 * Koen Dekker | koen.dekker@hva.nl
 * Marc Bakker | marc.bakker2@hva.nl
 
+**Metadata**
+
+- Klas: Tech-3
+- Vak: Blok Tech
+- Docenten: Ivo Nijhuis, Robert Spier, Michael kern
+
+The source code is available to everyone under the standard [MIT-license](LICENSE.txt).
+
 ## ❓ **What is Explora?**
-A travel app that connects users with pre-organized trips created by other travelers and organizers. But in this version there are some new features:
+A travel app that connects users with pre-organized trips created by other travelers and organizers. But in this version there are some new features: 
 
 * Create an account
 * Log in
