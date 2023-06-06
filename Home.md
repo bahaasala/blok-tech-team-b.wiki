@@ -12,7 +12,7 @@ Welcome to Explora! This repository contains the built Node.js web application, 
 - Vak: Blok Tech
 - Docenten: Ivo Nijhuis, Robert Spier, Michael kern
 
-The source code is available to everyone under the standard [MIT-license](LICENSE.txt).
+The source code is available to everyone under the standard [MIT-license](https://github.com/bahaasala/blok-tech-team-b/blob/main/LICENSE).
 
 ## ❓ **What is Explora?**
 A travel app that connects users with pre-organized trips created by other travelers and organizers. But in this version there are some new features: 
@@ -25,7 +25,7 @@ A travel app that connects users with pre-organized trips created by other trave
 
 ## 🤝 **Code of Conduct**
 
-This project uses a [Contributer Covenant](CODE_OF_CONDUCT.md) Code of Conduct. For more information or questions mail us.
+This project uses a [Contributor Covenant Code of Conduct](https://github.com/bahaasala/blok-tech-team-b/blob/main/CODE_OF_CONDUCT.md) Code of Conduct. For more information or questions mail us.
 
 ## 📦 **Installation**
 
@@ -48,12 +48,5 @@ To start the project, use the following command:
 ```js
 npm start
 ```
-
-## 🔍 **Sources**
-* Notifications API - Web APIs | MDN. (2023, 28 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API
-* Geolocation API - Web APIs | MDN. (2023, 20 februari). Geraadpleegd op 11 mei 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
-* Place Autocomplete  |  Places API  |  Google for Developers. (z.d.). Google for Developers. Geraadpleegd op 18 mei 18AD, van https://developers.google.com/maps/documentation/places/web-service/autocomplete
-* Geoapify GmbH. (2022, 22 december). Maps, APIs and components | Geoapify Location Platform. Geoapify. https://www.geoapify.com/
-* Reverse Geocoding  |  Maps JavaScript API  |  Google for Developers. (z.d.). Google for Developers. Geraadpleegd op 19 mei 2023, van https://developers.google.com/maps/documentation/javascript/examples/geocoding-reverse
 
 **Enjoy Exploring Explora! 🏝**
