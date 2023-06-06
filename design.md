@@ -6,7 +6,7 @@ To design a new user-friendly interface that aligns with our concept, we collect
 
 ![](https://raw.githubusercontent.com/wiki/bahaasala/blok-tech/img/inspiration.jpg)
 
-As a team we were very impressed with style the app already had. So we decided that as a team we would adapt the style fully. So that we can focus more on the technical parts of the application. Though, not the entire team has experience styling with the SASS preprocess. So that will be a learning experience for some. And the styling itself was already pretty advanced, so faithfully adapting that style while working in a team will also be quite the challenge itself.
+As a team we were very impressed with style the app already had. So we decided that as a team we would adapt the style fully. So that we can focus more on the technical parts of the application. Though, not the entire team has experience styling with the SASS preprocessor. So that will be a learning experience for some. And the styling itself was already pretty advanced, so faithfully adapting that style while working in a team will also be quite the challenge itself.
 
 ## Style Guide
 
