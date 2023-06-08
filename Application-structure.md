@@ -120,13 +120,13 @@ In this example, we are implementing Express Sessions middleware in our applicat
 ```javascript
 app.use(
   session({
-    secret: process.env.SESSION_SECRET, // Secret key for
+    secret: process.env.SESSION_SECRET, // Secret key for securing the session
     resave: false,
     saveUninitialized: false,
   })
 );
 app.use((req, res, next) => {
-  res.locals.isLoggedIn = req.session.isLoggedIn; // Lokale variabele voor het bijhouden van de sessiestatus
+  res.locals.isLoggedIn = req.session.isLoggedIn;
   next();
 });
 ```
