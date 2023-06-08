@@ -2,22 +2,6 @@
 
 ## LoFi Wirefames
 
-After creating the style guide, as a team, we began creating simple wireframe sketches for the selected feature. These wireframes were influenced by our concept, requirements, job story, and inspiration. Together, we designed 5 screens that represent the different stages of the user's journey during the process. Here are the screens we sketched:
-
-- Startpage
-- Trips page
-- Trip details page
-- Booking page
-- Confirmed page
-
-![](https://raw.githubusercontent.com/wiki/bahaasala/blok-tech/img/wireframes.jpg)
-
-## Wireflow
-
-This wireflow demonstrates the step-by-step functionality of the feature within the application, covering the entire process from start to finish. It illustrates how the feature will work and the user's journey throughout.
-
-![](https://raw.githubusercontent.com/wiki/bahaasala/blok-tech/img/wireflow1.jpg)
-
 For the team version of the Explore application we decided to make a new wireflow to make sense of our projects direction. We decided to add a few more features that we already have extensively written about in the [Ideas & Concept](https://github.com/bahaasala/blok-tech-team-b/wiki/Ideas-&-Concept) & [Requirements](https://github.com/bahaasala/blok-tech-team-b/wiki/requirements) wiki pages. But in short, we wanted to add some features based on our individual projects: We decided to add 5 new features: 
 
 - Create an account
