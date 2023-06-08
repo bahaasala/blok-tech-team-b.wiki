@@ -128,6 +128,7 @@ app.use((req, res, next) => {
   res.locals.isLoggedIn = req.session.isLoggedIn; // Lokale variabele voor het bijhouden van de sessiestatus
   next();
 });
+```
 
 By configuring Express Sessions with these options, we can establish a secure and efficient session management system in our application. It allows users to have persistent sessions, enabling features like account creation, login/logout functionality, and personalized data storage.
 
