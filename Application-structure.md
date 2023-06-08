@@ -80,6 +80,7 @@ This is how the folder structure looks like. A well-organized folder structure i
 ![image](https://github.com/bahaasala/blok-tech-team-b/assets/96053886/5ffc3492-849e-4583-8467-fe7d503894c7)
 
 ## Log in/register structure
+## Express-sessions
 We aim to provide users with the ability to create an account that allows them to save their desired bookings. To achieve this functionality, we intend to use Express Sessions. By implementing Express Sessions, we can enable users to create an account and subsequently log in. This feature allows users to securely store their personal information, such as booking preferences, providing a personalized experience. The user's personal information, also known as data, is securely stored in a database.
 
 Express Sessions acts as a middleware in our application, facilitating the management of user sessions. When a user creates an account and logs in, Express Sessions generates a unique session ID and stores it on the server. This session ID serves as a reference to associate user-specific data with subsequent requests. Consequently, users can effortlessly access their saved bookings and other relevant information whenever they log in.
@@ -95,7 +96,7 @@ Bcrypt is a widely used encryption algorithm that enhances the security of passw
 
 Bcrypt is known for its effectiveness in protecting against brute-force and dictionary attacks, as it introduces a built-in delay factor that slows down the hashing process, making it harder for attackers to crack the passwords. Its implementation in applications ensures that user data remains secure and confidential.
 
-## Example
+### Example
 In this example, the variable hashedPassword is being assigned the result of the bcrypt.hash() function. This function takes two parameters: password, which represents the plain-text password, and 10, which indicates the number of rounds to use for the password hashing algorithm.
 
 The bcrypt.hash() function applies a one-way hashing algorithm to the password using the specified number of rounds. The higher the number of rounds, the more computationally expensive the hashing process becomes, which adds an extra layer of security against brute-force attacks.
