@@ -79,6 +79,20 @@ This is how the folder structure looks like. A well-organized folder structure i
 
 FOTO!!!!!!!!!!!!!!!!!!!
 
+## Log in/register structure
+We would like to have
+
+## Security
+For the safety of the users used log in data, we have implemented BCrypt 
+
+Bcrypt is a widely used encryption algorithm that enhances the security of passwords and sensitive data. It employs a technique called "hashing" to transform the original information into an irreversible, fixed-length string of characters. This transformed string, known as the hash, is then stored in a database. When a user enters their password, bcrypt compares the entered password's hash with the stored hash to verify its correctness.
+
+**For example, password "password123" would be transformed into "a0$thIg8s7BUz9U68omf4w1AObXpXw11olVbqA2rgLWcQ.D5d6a/3x4u"**
+
+Bcrypt is known for its effectiveness in protecting against brute-force and dictionary attacks, as it introduces a built-in delay factor that slows down the hashing process, making it harder for attackers to crack the passwords. Its implementation in applications ensures that user data remains secure and confidential.
+
+
+## NPM Installations
 For our back-end application structure, we are using the following NPM installs: 
 * Express: Required to create a web server.
 * BCrypt: Provides functions for hashing and comparing passwords.
