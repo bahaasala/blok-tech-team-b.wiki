@@ -9,6 +9,9 @@
 * [Version Control](https://github.com/bahaasala/blok-tech-team-b/wiki/git)
 * [Linters and Standards](https://github.com/bahaasala/blok-tech-team-b/wiki/linters)
 
+## 🌞 Front End
+* [Performance](https://github.com/bahaasala/blok-tech-team-b/wiki/performance)
+* [Sass](https://github.com/bahaasala/blok-tech-team-b/wiki/sass)
 
 ## 🗂️ Application structure
 * [Application structure](https://github.com/bahaasala/blok-tech-team-b/wiki/Application-structure)
