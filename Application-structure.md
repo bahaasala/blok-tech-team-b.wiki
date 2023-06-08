@@ -115,7 +115,7 @@ In this example, we are implementing Express Sessions middleware in our applicat
 
 2. resave: When set to false, this option indicates that the session should not be saved to the session store if it was not modified during the request. This helps optimize performance by avoiding unnecessary session updates.
 
-saveUninitialized: When set to false, this option ensures that a session is not saved for a request if it is unmodified or does not contain any data. This avoids storing empty or unused sessions in the session store, improving efficiency.
+3. saveUninitialized: When set to false, this option ensures that a session is not saved for a request if it is unmodified or does not contain any data. This avoids storing empty or unused sessions in the session store, improving efficiency.
 ```javascript
 app.use(
   session({
