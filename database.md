@@ -64,6 +64,7 @@ Because the database models are getting more and more complex, a package like mo
 Mongoose even lets the developer validate the data to make sure its within certain paramaters, like a number that has to be 1 - 99. This relieves some (not all) of the responsibility from the API routes to make sure no wrong values get inserted into the database. This does not mean data validation can be ignored in all other places, but it is a good fallback for when validation is missing in the API route.
 
 To make a schema you can simple create a const with a new mongoose.schema. A schema works similar to a json object, as you can see in the image below.
+
 ![](./images/schema_example.png)
 
 As you might be able to see you can define multiple schema's and combine them, like We did with room: roomSchema for example.
@@ -90,5 +91,6 @@ To be able to chain multiple test together, we made a test-runner file. This has
 This file can be run with a script called test that ecexutes with 'npm run test'.
 
 Jest not only works for models, but can be used for anything and everything that processes data, like an API or a util function. The next step would be automatically running this script in a pipeline when a pull request is created/updated.
+
 ![](./images/jest1.png)
 ![](./images/jest2.png)
