@@ -10,12 +10,13 @@
 * [Linters and Standards](https://github.com/bahaasala/blok-tech-team-b/wiki/linters)
 
 ## 🌞 Front End
-* [Performance](https://github.com/bahaasala/blok-tech-team-b/wiki/performance)
 * [Sass](https://github.com/bahaasala/blok-tech-team-b/wiki/sass)
+* [Performance](https://github.com/bahaasala/blok-tech-team-b/wiki/performance)
 
 ## 🗂️ Application structure
 * [Application structure](https://github.com/bahaasala/blok-tech-team-b/wiki/Application-structure)
 * [Database structure](https://github.com/bahaasala/blok-tech-team-b/wiki/database)
+* [MVC](https://github.com/bahaasala/blok-tech-team-b/wiki/mvc)
 * [Client-side structure](https://github.com/bahaasala/blok-tech-team-b/wiki/component)
 * [Deployment](https://github.com/bahaasala/blok-tech-team-b/wiki/deployment)
 
