@@ -7,7 +7,7 @@ For the team version of the Explore application we decided to make a new wireflo
 - Create an account
 - Log in
 - Book a trip.
-- Cancel a hotel booking
+- Cancel a trip booking
 - Update account settings
 - Write a review
 
