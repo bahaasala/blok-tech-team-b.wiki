@@ -65,6 +65,7 @@ Mongoose even lets the developer validate the data to make sure its within certa
 
 To make a schema you can simple create a const with a new mongoose.schema. A schema works similar to a json object, as you can see in the image below.
 ![](./images/schema_example.png)
+
 As you might be able to see you can define multiple schema's and combine them, like We did with room: roomSchema for example.
 In these schema's you can also define types. The updated_at needs to be a javascript Date, price needs to be a Number and a user needs to be a single valid MongoDB ObjectId. If the Id doesnt exist in the User collection, an error will be returned. This way you can make sure that the database always houses valid data.
 
