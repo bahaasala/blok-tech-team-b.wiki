@@ -5,10 +5,11 @@
 For the team version of the Explore application we decided to make a new wireflow to make sense of our projects direction. We decided to add a few more features that we already have extensively written about in the [Ideas & Concept](https://github.com/bahaasala/blok-tech-team-b/wiki/Ideas-&-Concept) & [Requirements](https://github.com/bahaasala/blok-tech-team-b/wiki/requirements) wiki pages. But in short, we wanted to add some features based on our individual projects: We decided to add 5 new features: 
 
 - Create an account
-- Log in 
-- Book a hotel
-- Cancel a hotel booking
-- Update account settings. 
+- Log in
+- Book a trip.
+- Cancel a trip booking
+- Update account settings
+- Write a review
 
 Before building the app, we wanted to visualize the interface and flow. So that we are sure what we are building together, and if it makes sense on paper. This will safe us a lot of time in the future.
 
@@ -17,8 +18,8 @@ Before building the app, we wanted to visualize the interface and flow. So that 
 ### Screen explanation
 * **Create an account:** Add your account data to a form and upload said data to the mongoDB database.
 * **Log in:** Search for existing account data form database and send it to the templated pages.
-* **Book a hotel:** Add booked hotel data to your account data in the database.
-* **Cancel a hotel booking:** Delete your booking data from your account from database.
+* **Book a trip:** Add trip data to your account data in the database.
+* **Cancel a trip booking:** Delete your booking data from your account from database.
 * **Update account settings:** Change your account data from database.
 
 ## HiFi Screens
