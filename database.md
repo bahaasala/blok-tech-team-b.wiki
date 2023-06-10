@@ -76,6 +76,57 @@ I HAVE NOT MADE THIS YET. WILL BE ADDED LATER.
 
 The last thing you need to do is export the schema as a model, after which you can use the model in any of your API's. 
 
+## Using Mongoose models
+To use the model you first have to import it to the relevant file:
+```js
+const User = require("./User")
+```
+
+After this you can perform all kinds of actions on the model. 
+For example, you can create a new object and save it to the database collection.
+```js
+// Create a new booking
+    const newBooking = new Booking({
+      user: savedUser._id,
+      date_range: {
+        start_date: new Date("2023-06-08"),
+        end_date: new Date("2023-06-10")
+      },
+      room: {
+        type: "room-type",
+        gender: "both",
+        price: 100
+      },
+      price: 100,
+      destination: "Booking destination"
+    })
+
+    // Save the booking to the test database
+    const savedBooking = await newBooking.save()
+```
+
+To find this entry you can do the following:
+```js
+// Fetch the saved booking from the database
+    const foundBooking = await Booking.findById(savedBooking._id)
+```
+
+Once you have found an object you can edit all of it't properties, like:
+```js
+foundBooking.destination = 'Andere destination'
+
+foundBooking.save()
+```
+
+There are also other ways to update the entry, but using things like .update() tends to bypass a lot of the built in safety of mongoose, which is why we will try not to use those queries.
+
+If you have an id-related field(like 'user'), you can populate the property with .populate('user'). This looks at the id and fills in all the other information related to that user. You have to add this when finding or creating a user, because the values of the user can change at any time.
+```js
+    const foundBooking = await Booking.findById(savedBooking._id).populate(
+      "user"
+    )
+```
+
 To make sure all the code works the way it is supposed to, we have made a few test that go through the CRUD actions of each model. Using a testing framework like Jest this is made very easy. 
 
 # Jest
