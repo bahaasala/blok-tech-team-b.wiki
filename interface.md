@@ -18,8 +18,8 @@ Before building the app, we wanted to visualize the interface and flow. So that 
 ### Screen explanation
 * **Create an account:** Add your account data to a form and upload said data to the mongoDB database.
 * **Log in:** Search for existing account data form database and send it to the templated pages.
-* **Book a hotel:** Add booked hotel data to your account data in the database.
-* **Cancel a hotel booking:** Delete your booking data from your account from database.
+* **Book a trip:** Add trip data to your account data in the database.
+* **Cancel a trip booking:** Delete your booking data from your account from database.
 * **Update account settings:** Change your account data from database.
 
 ## HiFi Screens
