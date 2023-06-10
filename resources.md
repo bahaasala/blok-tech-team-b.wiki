@@ -25,3 +25,4 @@
 * GitHub: Let’s build from here. (z.d.). GitHub. https://raw.githubusercontent.com/
 * hAarthi. (2023). How to Start Linting your JavaScript Code? Atatus Blog - For DevOps Engineers, Web App  Developers and Server Admins. https://www.atatus.com/blog/how-to-start-linting-your-javascript-code/#jshint
 * Prettier · Opinionated Code Formatter. (z.d.). https://prettier.io/
+* Sass: Sass Basics. (z.d.). https://sass-lang.com/guide
