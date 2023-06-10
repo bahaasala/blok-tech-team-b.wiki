@@ -68,6 +68,7 @@ Will make you be able to share a set of CSS properties with multiple selectors. 
 ## Operators
 Lets you do simple math with math operators like: +, -, *, math.div & %. This is for advanced styling. Obviously we didn't implement this into our own code. But it is good to know that advanced features like this exist?
 
-
-
+> References:
+>
+> - Sass: Sass Basics. (z.d.). https://sass-lang.com/guide
 
