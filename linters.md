@@ -10,8 +10,25 @@ A linter is a tool to help you improve your code. But in what ways does it do th
 
 !!NOG GEEN KEUZE
 
-As a team we chose XXX because of it's ease of use. It helps easily identify and quickly find issues in the code.
-It automatically fixes many problems with its syntax-aware features. You can customize XXX by writing your own rules, making it work exactly as needed for your project. While the developer is coding, the linter makes sure the code doesn't have any problems according to the linter before pushing to their branch.
+As a team we chose ESLint because of it's ease of use. It helps easily identify and quickly find issues in the code.
+It automatically fixes many problems with its syntax-aware features. You can customize ESLint by writing your own rules, making it work exactly as needed for your project. While the developer is coding, the linter makes sure the code doesn't have any problems according to the linter before pushing to their branch.
+
+To make sure all developers all developers are using the same linting rules. We have a settings.json file in our repository for all developers to use. Simply by copying and pasting the rules into the developers settings.json. We have rules such as: formatting on paste, type and save.
+
+Here's the settings used:
+
+```
+{
+  "eslint.format.enable": true,
+  "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+  "editor.formatOnPaste": false, // required
+  "editor.formatOnType": false, // required
+  "editor.formatOnSave": true, // optional
+  "editor.formatOnSaveMode": "file", // required to format on save
+  "files.autoSave": "onFocusChange", // optional but recommended
+  "vs-code-prettier-eslint.prettierLast": false // set as "true" to run 'prettier' last not first
+}
+```
 
 ## Chosen Formatter, rules and customization
 
