@@ -8,8 +8,6 @@ A linter is a tool to help you improve your code. But in what ways does it do th
 
 ## Chosen Linter, rules and customization
 
-!!NOG GEEN KEUZE
-
 As a team we chose ESLint because of it's ease of use. It helps easily identify and quickly find issues in the code.
 It automatically fixes many problems with its syntax-aware features. You can customize ESLint by writing your own rules, making it work exactly as needed for your project. While the developer is coding, the linter makes sure the code doesn't have any problems according to the linter before pushing to their branch.
 
