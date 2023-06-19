@@ -74,11 +74,6 @@ trip.availability.forEach((available) => {
   }
 });
 ```
-## Files structure
-This is how the folder structure looks like. A well-organized folder structure is essential for a professional and organized application. It makes file management easier, improves collaboration, and reduces issues, like bugs.
-
-![image](https://github.com/bahaasala/blok-tech-team-b/assets/96053886/5ffc3492-849e-4583-8467-fe7d503894c7)
-
 ## Log in/register structure
 ### Express-sessions
 We aim to provide users with the ability to create an account that allows them to save their desired bookings. To achieve this functionality, we intend to use Express Sessions. By implementing Express Sessions, we can enable users to create an account and subsequently log in. This feature allows users to securely store their personal information, such as booking preferences, providing a personalized experience. The user's personal information, also known as data, is securely stored in a database.
