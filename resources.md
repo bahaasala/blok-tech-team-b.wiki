@@ -28,3 +28,5 @@
 * Sass: Sass Basics. (z.d.). https://sass-lang.com/guide
 * JavaScript Minify Tool  | DigitalOcean. (z.d.). https://www.digitalocean.com/community/tools/minify
 * JavaScript Minifier & Compressor | Toptal®. (z.d.). https://www.toptal.com/developers/javascript-minifier
+* MVC Framework - Introduction. (z.d.). https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm#:~:text=The%20Model%2DView%2DController%20(,development%20aspects%20of%20an%20application.
+* Wikipedia contributors. (2023b). Model–view–controller. Wikipedia. https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
