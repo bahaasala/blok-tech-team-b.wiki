@@ -8,5 +8,6 @@ A deployment service, also known as a deployment platform or deployment tool, is
 ## How we deployed our project
 We used the same deployment service Koen used for his A1 assignment because it's a free and easy to use service. All you have to do is make an account and link the repository to https://cyclic.sh/. To make sure the deployment works you need to give the information of the .env file. Only the cyclic account user can see the .env info because all information gets encrypted.
 
-
-https://easy-cyan-sheep-robe.cyclic.app/Home
+> References:
+>
+> - Cyclic.sh - Fullstack Javascript Apps - Deploy and Host in Seconds. (z.d.). Cyclic.sh. https://cyclic.sh/
