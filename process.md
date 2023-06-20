@@ -14,7 +14,7 @@ Because I'm in an advanced group I wanted to set my boundaries very clear as soo
 * How do I implement styling with SASS?
 * How do I work with an MVC architecture based app?
 * How do I work in a team with the same code as my teammates?
-* How do I minify javascript files to optimize our app?
+* How do I minify javascript files to increase optimization in our app?
 
 ### MY IMPLEMENTED FEATURE
 I simply wanted to add a review function thats based on my A1 form assignment. So I wanted to send a rating (with stars), your current location and description data. I also added my progressive enhancements back in. All of these subfeature of the main form feature is already thoroughly documented in my A1 repository wiki. But in short:
