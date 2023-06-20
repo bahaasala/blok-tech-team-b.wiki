@@ -18,6 +18,7 @@ The user model will house all the data of a user. A user entry is synonymous to 
 - Image url (profile picture)
 - Saved trips (trips the user has wishlisted) - related to the trip model
 - Booked trips (trips the user has actually booked) - related to the trip model
+- Seen trips (trips the user has seen and skipped) - related to the trip model
 
 ## Trip model
 The trip model will house all the data of a trip or destination. This is something the user is able to scroll through and book. There are various options the user can select, like a room or their availability. The following information will be saved for any given trip:
@@ -39,11 +40,11 @@ The trip model will house all the data of a trip or destination. This is somethi
 - Images (Extra images the trip can display)
   -- Image url
   -- Image alt
-- Booked by (what user(s) have booked this trip)
 
 ## Booking model
 The booking model will house all the data of an individual booking (from a user on a trip). This is somewhat similar to the trip model, but has more information related to the user and keeps the relevant trip information. The following information will be saved for a booking:
 - User (what user has booked this trip)
+- Trip
 - Created at date
 - Updated at date
 - Date range (the selected availability)
@@ -53,8 +54,14 @@ The booking model will house all the data of an individual booking (from a user 
   -- type
   -- gender
   -- price
-- Price
-- Destination (location)
+
+## Review model
+In order to use most (if not all) of our features, we added a reviews functionality that lets users leave a comment on a trip. The following information will be saved for a review:
+- User
+- Trip
+- Booking
+- Created at date
+- Updated at date
 
 The mapping of these models was done with schema's, specifically using mongoose.
 
