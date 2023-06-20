@@ -30,4 +30,4 @@ At first i struggled to understand how this architecture pattern works. I read a
 Pretty much all of my teammates are already familiar with the preprocessor SASS. And they wanted to use this when we styled our app. Therefore I wanted to research SASS so that i can understand what SASS code is already written and how i do that myself. So that's why I wrote the wiki page about SASS in our repository.
 
 ### JS MINIFY
-All of us wanted to research a form of optimization. So chose to research a form of JS MINIFY. But i wanted to keep it simple so i decided to simply use a website to paste code and receive a minified version of it. More of that in the optimization wiki page.
+All of us wanted to research a form of optimization. So chose to research a form of JS MINIFY. But i wanted to keep it simple so i decided to simply use a website to paste code and receive a minified version of it. More of that in the performance wiki page.
