@@ -31,3 +31,6 @@ Pretty much all of my teammates are already familiar with the preprocessor SASS.
 
 ### JS MINIFY
 All of us wanted to research a form of optimization. So chose to research a form of JS MINIFY. But i wanted to keep it simple so i decided to simply use a website to paste code and receive a minified version of it. More of that in the performance wiki page.
+
+### CONCLUSION
+I don't want to do anything with code anymore. It just isn't for me. I might still wan't to be better at making HTML, CSS, JS based prototypes. But nothing more complex than that. I really didn't enjoy my time with these two assignments.
