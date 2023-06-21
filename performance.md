@@ -1,7 +1,20 @@
 # Performance
 
-## Sass minify
+## Gulp and uglify css
+
+Gulp is a JavaScript task runner and build system that automates repetitive tasks in the development workflow. It simplifies the process of tasks such as file manipulation, code compilation, and asset optimization. By defining tasks in a configuration file, developers can specify the source files, transformations, and destinations for their projects.
+
+But for our project we only use it for uglifying the css. Why would you want to do that? If you uglify your css file, or in other terms format it. You delete all unneeded spaces, comments etc. That makes your file size smaller. So that when the user loads up the website, it loads just a little bit faster. In our project we used a Gulp extension to do that automatically. The gulp-uglify extension needs some setup. But in short it grabs our compiled Sass css file. And the extension uglifies that file and puts it in a separate folder that the website loads.
+
+Install the extension:
+```
+npm install --save gulp-uglifycss
+```
+
+
+
 https://gulpjs.com/
+https://www.npmjs.com/package/gulp-uglifycss
 
 ## JS minify
 Minifying your JS code removes all unnecessary characters, indentation, comments & long names for variables by replacing it with something shorter. You shorten your code to make the files a smaller size. A smaller file size means a faster load speed for your site. And users often choose the faster website.
