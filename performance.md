@@ -96,6 +96,3 @@ $ npm install compression
 > References:
 >
 > - npm: compression. (z.d.). npm. https://www.npmjs.com/package/compression
-
-## Task runner
-https://gulpjs.com/
