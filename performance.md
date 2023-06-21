@@ -71,7 +71,8 @@ gulp.task('compress', function() {
 Our site uses a lot of background and trip images. Those images file sizes can slowly add up, which can make the site load very slow. With IMG lazy load we can bypass that issue without making the files size small for every images that the site uses. With lazy load the image only renders when it is in view of the users screen. But lazy load can also be included added to iframes.
 
 For example:
-``<img src="image.jpg" alt="..." loading="lazy" />
+```
+<img src="image.jpg" alt="..." loading="lazy" />
 <iframe src="video-player.html" title="..." loading="lazy"></iframe>
 `html
 ```
