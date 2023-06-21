@@ -70,7 +70,16 @@ gulp.task('compress', function() {
 ## IMG lazy load alles
 binnen de code zelf lazy load
 
-## Compression NPM
+## Compression 
+Compression is an Node.js compression middleware. Which allows to compress image files down that are being sent in. In our project the user is able to upload is his or her own profile picture. Sometimes those files that users send in are very large in file size. To make sure the site keeps running smoothly we want to downsize those files sizes. Currently the user is to send in a profile picture as large as 10MB. That is very large, but the compressor turns that file to approximately 70kb to 50kb. This makes sure our site doesn't slow down because of extremely large images.
+
+We implemented it by doing...
+
+Install the extension and add to dependancies:
+```
+$ npm install compression
+```
+
 https://www.npmjs.com/package/compression
 
 ## Task runner
