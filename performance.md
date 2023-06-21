@@ -51,6 +51,17 @@ Install the extension and add to dependancies:
 npm install --save-dev gulp-minify
 ```
 
+Setup gulp-minify:
+```javascript
+const minify = require('gulp-minify');
+ 
+gulp.task('compress', function() {
+  gulp.src(['lib/*.js', 'lib/*.mjs'])
+    .pipe(minify())
+    .pipe(gulp.dest('dist'))
+});
+```
+
 > References:
 >
 > - JavaScript Minify Tool  | DigitalOcean. (z.d.). https://www.digitalocean.com/community/tools/minify
