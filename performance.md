@@ -95,8 +95,8 @@ const compressProfilePicture = async (source, destination) => {
   await compressImage(source, destination, 80)
 }
 ```
+The purpose of this code is to compress an image using the sharp library. The compressImage function can be used to compress images with a custom quality, while the compressProfilePicture function is specifically designed to compress profile pictures with a predefined quality of 80.
 
-Het doel van deze code is om een afbeelding te comprimeren met behulp van de sharp-library. De functie compressImage kan worden gebruikt om afbeeldingen te comprimeren met een aangepaste kwaliteit, terwijl de functie compressProfilePicture specifiek is ontworpen om profielfoto's te comprimeren met een vooraf gedefinieerde kwaliteit van 80.
 Install the extension and add to dependancies:
 ```
 $ npm install compression
