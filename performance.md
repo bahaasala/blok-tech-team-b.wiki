@@ -6,20 +6,39 @@ Gulp is a JavaScript task runner and build system that automates repetitive task
 
 But for our project we only use it for uglifying the css. Why would you want to do that? If you uglify your css file, or in other terms format it. You delete all unneeded spaces, comments etc. That makes your file size smaller. So that when the user loads up the website, it loads just a little bit faster. In our project we used a Gulp extension to do that automatically. The gulp-uglify extension needs some setup. But in short it grabs our compiled Sass css file. And the extension uglifies that file and puts it in a separate folder that the website loads.
 
+<img width="1372" alt="Scherm­afbeelding 2023-06-21 om 14 32 09" src="https://github.com/bahaasala/blok-tech-team-b/assets/118165939/157ea09c-ddcb-48c8-8a1c-925f08a3de3b">
+
 Install the extension:
 ```
 npm install --save gulp-uglifycss
 ```
 
+Set up Gulp and Gulp-uglify
+``` javascript
+const gulp = require("gulp")
+const cleanCSS = require("gulp-clean-css")
 
+function minifyCss() {
+  return gulp
+    .src("public/css/index.css")
+    .pipe(cleanCSS())
+    .pipe(gulp.dest("public/css/min"))
 
-https://gulpjs.com/
-https://www.npmjs.com/package/gulp-uglifycss
+}
+
+exports.default = gulp.series(minifyCss)
+```
+
+> References:
+>
+> - gulp.js. (z.d.). https://gulpjs.com/
+> - npm: gulp-uglifycss. (z.d.). npm. https://www.npmjs.com/package/gulp-uglifycss
+> - How to Minify CSS, JS, and HTML - KeyCDN Support. (z.d.). KeyCDN. https://www.keycdn.com/support/how-to-minify-css-js-and-html
 
 ## JS minify
 Minifying your JS code removes all unnecessary characters, indentation, comments & long names for variables by replacing it with something shorter. You shorten your code to make the files a smaller size. A smaller file size means a faster load speed for your site. And users often choose the faster website.
 
-![Scherm­afbeelding 2023-06-10 om 13 57 29](https://github.com/bahaasala/blok-tech-team-b/assets/118165939/a180d6df-e899-4ef7-b740-3049a105a4e4)
+<img width="1372" alt="Scherm­afbeelding 2023-06-21 om 14 32 09" src="https://github.com/bahaasala/blok-tech-team-b/assets/118165939/ff910077-10c9-425f-8c5d-8cea8b9e617e">
 
 The code that should be minified is the code that is loaded on the browser, not the source. Because minified code is VERY hard to read and change/improve. Incidentally, this also makes it harder for other online people to copy or steal. So the code we minify is the code we upload to the app version we ultimately upload to the deployment service.
 
