@@ -8,7 +8,7 @@ But for our project we only use it for minifying the css. Why would you want to 
 
 <img width="1372" alt="Scherm­afbeelding 2023-06-21 om 14 32 09" src="https://github.com/bahaasala/blok-tech-team-b/assets/118165939/157ea09c-ddcb-48c8-8a1c-925f08a3de3b">
 
-Install the extension:
+Install the plugin:
 ```
 npm install --save gulp-clean-css
 ```
