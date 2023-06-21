@@ -1,9 +1,9 @@
 ## 🧐 Concept
-* 💡 [Ideas & Concept](https://github.com/bahaasala/blok-tech-team-b/wiki/Ideas-&-Concept)
-* 🙋🏻‍♂️ [Target Audience](https://github.com/bahaasala/blok-tech-team-b/wiki/audience)
-* ‼️ [Requirements](https://github.com/bahaasala/blok-tech-team-b/wiki/requirements)
-* ✨ [Design & Styling](https://github.com/bahaasala/blok-tech-team-b/wiki/design)
-* 💻 [Interface](https://github.com/bahaasala/blok-tech-team-b/wiki/interface)
+*  [Ideas & Concept](https://github.com/bahaasala/blok-tech-team-b/wiki/Ideas-&-Concept)
+*  [Target Audience](https://github.com/bahaasala/blok-tech-team-b/wiki/audience)
+*  [Requirements](https://github.com/bahaasala/blok-tech-team-b/wiki/requirements)
+*  [Design & Styling](https://github.com/bahaasala/blok-tech-team-b/wiki/design)
+*  [Interface](https://github.com/bahaasala/blok-tech-team-b/wiki/interface)
 
 ## 📜 Project rules
 * [Version Control](https://github.com/bahaasala/blok-tech-team-b/wiki/git)
