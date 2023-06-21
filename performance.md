@@ -1,6 +1,6 @@
 # Performance
 
-## Gulp and uglify css
+## Gulp and cleanCSS
 
 Gulp is a JavaScript task runner and build system that automates repetitive tasks in the development workflow. It simplifies the process of tasks such as file manipulation, code compilation, and asset optimization. By defining tasks in a configuration file, developers can specify the source files, transformations, and destinations for their projects.
 
@@ -10,7 +10,7 @@ But for our project we only use it for uglifying the css. Why would you want to 
 
 Install the extension:
 ```
-npm install --save gulp-uglifycss
+npm install --save gulp-clean-css
 ```
 
 Set up Gulp and Gulp-uglify
