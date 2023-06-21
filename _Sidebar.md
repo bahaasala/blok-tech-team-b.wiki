@@ -21,7 +21,7 @@
 * [Client-side structure](https://github.com/bahaasala/blok-tech-team-b/wiki/component)
 * [Deployment](https://github.com/bahaasala/blok-tech-team-b/wiki/deployment)
 
-## Meta 
+## 💾 Meta 
 * [Feedback](https://github.com/bahaasala/blok-tech-team-b/wiki/feedback)
 * [Process](https://github.com/bahaasala/blok-tech-team-b/wiki/process)
 * [Resources](https://github.com/bahaasala/blok-tech-team-b/wiki/resources)
