@@ -38,7 +38,7 @@ exports.default = gulp.series(minifyCss)
 ## JS minify
 Minifying your JS code removes all unnecessary characters, indentation, comments & long names for variables by replacing it with something shorter. You shorten your code to make the files a smaller size. A smaller file size means a faster load speed for your site. And users often choose the faster website.
 
-<img width="1372" alt="Scherm­afbeelding 2023-06-21 om 14 32 09" src="https://github.com/bahaasala/blok-tech-team-b/assets/118165939/ff910077-10c9-425f-8c5d-8cea8b9e617e">
+![Scherm­afbeelding 2023-06-10 om 13 57 29](https://github.com/bahaasala/blok-tech-team-b/assets/118165939/35bac1d2-be33-4004-98e0-a5194617334d)
 
 The code that should be minified is the code that is loaded on the browser, not the source. Because minified code is VERY hard to read and change/improve. Incidentally, this also makes it harder for other online people to copy or steal. So the code we minify is the code we upload to the app version we ultimately upload to the deployment service.
 
