@@ -18,7 +18,6 @@
 * [Account structure](https://github.com/bahaasala/blok-tech-team-b/wiki/Account-structure)
 * [Database structure](https://github.com/bahaasala/blok-tech-team-b/wiki/database)
 * [MVC](https://github.com/bahaasala/blok-tech-team-b/wiki/mvc)
-* [Client-side structure](https://github.com/bahaasala/blok-tech-team-b/wiki/component)
 * [Deployment](https://github.com/bahaasala/blok-tech-team-b/wiki/deployment)
 
 ## 💾 Meta 
