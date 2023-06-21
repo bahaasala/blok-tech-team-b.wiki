@@ -77,7 +77,7 @@ For example:
 `html
 ```
 
-We included this feature to... by doing...
+We included this feature in all images. Since images decide on their own if they need to be lazy loaded, we can add lazy loading to all images.
 
 > References:
 >
