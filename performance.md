@@ -67,8 +67,20 @@ gulp.task('compress', function() {
 > - JavaScript Minify Tool  | DigitalOcean. (z.d.). https://www.digitalocean.com/community/tools/minify
 > - JavaScript Minifier & Compressor | Toptal®. (z.d.). https://www.toptal.com/developers/javascript-minifier
 
-## IMG lazy load alles
-binnen de code zelf lazy load
+## IMG lazy load
+Our site uses a lot of background and trip images. Those images file sizes can slowly add up, which can make the site load very slow. With IMG lazy load we can bypass that issue without making the files size small for every images that the site uses. With lazy load the image only renders when it is in view of the users screen. But lazy load can also be included added to iframes.
+
+For example:
+``<img src="image.jpg" alt="..." loading="lazy" />
+<iframe src="video-player.html" title="..." loading="lazy"></iframe>
+`html
+```
+
+We included this feature to... by doing...
+
+> References:
+>
+> - Lazy loading - Web performance | MDN. (2023, 30 maart). https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading
 
 ## Compression 
 Compression is an Node.js compression middleware. Which allows to compress image files down that are being sent in. In our project the user is able to upload is his or her own profile picture. Sometimes those files that users send in are very large in file size. To make sure the site keeps running smoothly we want to downsize those files sizes. Currently the user is to send in a profile picture as large as 10MB. That is very large, but the compressor turns that file to approximately 70kb to 50kb. This makes sure our site doesn't slow down because of extremely large images.
