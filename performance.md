@@ -80,7 +80,9 @@ Install the extension and add to dependancies:
 $ npm install compression
 ```
 
-https://www.npmjs.com/package/compression
+> References:
+>
+> - npm: compression. (z.d.). npm. https://www.npmjs.com/package/compression
 
 ## Task runner
 https://gulpjs.com/
