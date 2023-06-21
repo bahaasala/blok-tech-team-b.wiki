@@ -86,8 +86,17 @@ We included this feature to... by doing...
 ## Compression 
 Compression is an Node.js compression middleware. Which allows to compress image files down that are being sent in. In our project the user is able to upload is his or her own profile picture. Sometimes those files that users send in are very large in file size. To make sure the site keeps running smoothly we want to downsize those files sizes. Currently the user is to send in a profile picture as large as 10MB. That is very large, but the compressor turns that file to approximately 70kb to 50kb. This makes sure our site doesn't slow down because of extremely large images.
 
-We implemented it by doing...
+A small example used in our app:
+```javascript
+const compressImage = async (source, destination, quality) => {
+  await sharp(source).jpeg({ quality: quality }).toFile(destination)
+}
+const compressProfilePicture = async (source, destination) => {
+  await compressImage(source, destination, 80)
+}
+```
 
+Het doel van deze code is om een afbeelding te comprimeren met behulp van de sharp-library. De functie compressImage kan worden gebruikt om afbeeldingen te comprimeren met een aangepaste kwaliteit, terwijl de functie compressProfilePicture specifiek is ontworpen om profielfoto's te comprimeren met een vooraf gedefinieerde kwaliteit van 80.
 Install the extension and add to dependancies:
 ```
 $ npm install compression
