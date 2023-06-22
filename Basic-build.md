@@ -76,7 +76,7 @@ trip.availability.forEach((available) => {
 ```
 
 ## NPM Installations
-For our back-end application structure, we are using the following NPM installs: 
+For our back-end application structure, we are using for example the following NPM installs: 
 * Express: Required to create a web server.
 * BCrypt: Provides functions for hashing and comparing passwords.
 * Express-session: Enables session management.
