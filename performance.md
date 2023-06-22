@@ -53,13 +53,12 @@ npm install --save-dev gulp-uglify
 
 Setup gulp-minify:
 ```javascript
-const minify = require('gulp-minify');
- 
-gulp.task('compress', function() {
-  gulp.src(['lib/*.js', 'lib/*.mjs'])
-    .pipe(minify())
-    .pipe(gulp.dest('dist'))
-});
+function minifyJs() {
+  return gulp
+    .src("public/js/*.js")
+    .pipe(uglify())
+    .pipe(gulp.dest("public/js/min"))
+}
 ```
 
 > References:
