@@ -14,7 +14,7 @@
 * [Performance](https://github.com/bahaasala/blok-tech-team-b/wiki/performance)
 
 ## 🗂️ Application structure
-* [Basic build](https://github.com/bahaasala/blok-tech-team-b/wiki/Application-structure)
+* [Basic build](https://github.com/bahaasala/blok-tech-team-b/wiki/Basic-build)
 * [Account structure](https://github.com/bahaasala/blok-tech-team-b/wiki/Account-structure)
 * [Database structure](https://github.com/bahaasala/blok-tech-team-b/wiki/database)
 * [MVC](https://github.com/bahaasala/blok-tech-team-b/wiki/mvc)
