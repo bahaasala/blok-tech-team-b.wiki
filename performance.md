@@ -48,7 +48,7 @@ But after doing some more research about gulp and whats possible with that techn
 
 Install the extension and add to dependancies:
 ```
-npm install --save-dev gulp-minify
+npm install --save-dev gulp-uglify
 ```
 
 Setup gulp-minify:
